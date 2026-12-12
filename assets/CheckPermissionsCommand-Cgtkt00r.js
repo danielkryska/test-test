@@ -1,0 +1,1 @@
+import{R as e,ep as a}from"./index-CsELJI7R.js";class n extends e{}class o{async handle(){a()}}export{o as C,n as a};

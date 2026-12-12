@@ -1,0 +1,1 @@
+const s=6e4,a=3e5,T=async(t,o)=>{let e;try{return await Promise.race([t(),new Promise((i,r)=>{e=setTimeout(()=>r(new Error("timed out")),o)})])}finally{e!==void 0&&clearTimeout(e)}};export{a as D,s as a,T as w};
