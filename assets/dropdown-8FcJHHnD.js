@@ -1,0 +1,6 @@
+import{eI as u,H as n,aG as w,dC as f,I as o,fe as g,dY as x,dZ as D,d_ as v,ff as C,fg as h}from"./index-38d9GDJO.js";import{B as j}from"./trash-2-CJ9JbEmr.js";/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const R=u("ChevronDown",[["path",{d:"m6 9 6 6 6-6",key:"qrunsl"}]]);function E(e){const r=n.useRef(e);n.useEffect(()=>{r.current=e}),n.useEffect(()=>{const s=()=>r.current(!1);return window.addEventListener("navigate",s),()=>window.removeEventListener("navigate",s)},[])}const N={sm:"w-dropdown-sm",md:"w-dropdown-md",lg:"w-dropdown-lg",xl:"w-dropdown-xl"},S={sm:"p-popover-pad-sm",md:"p-popover-pad-md",lg:"p-popover-pad-lg",xl:"px-modal-pad-x-md py-modal-pad-y-md"};function T(e){return S[e]}function I(e){return w(N[e],T(e))}function _({open:e,onOpenChange:r,children:s,content:d,size:p="md",align:l="end",tooltip:t,contentDataE2e:a,onOpenAutoFocus:c}){const m=f();if(E(r),m)return o.jsx(j,{open:e,onOpenChange:r,trigger:s,"data-e2e":a,children:d});const i=o.jsx(h,{asChild:!0,children:s});return o.jsxs(g,{open:e,onOpenChange:r,children:[t?o.jsxs(x,{children:[o.jsx(D,{asChild:!0,children:i}),o.jsx(v,{children:t})]}):i,o.jsx(C,{align:l,onOpenAutoFocus:c,className:I(p),"data-e2e":a,children:d})]})}export{R as C,_ as D};
