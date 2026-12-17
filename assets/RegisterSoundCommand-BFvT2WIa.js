@@ -1,0 +1,1 @@
+import{R as e,el as a,ez as r}from"./index-DoIGX2mx.js";class n extends e{constructor(s){super(),this.registration=s}}class i{validate(s){return s.registration.getErrors()}}class d{async handle(s){a().set(r,s.registration)}}export{n as R,i as a,d as b};
