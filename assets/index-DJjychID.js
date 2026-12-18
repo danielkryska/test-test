@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-K_bJb1vl.js","assets/index-DVt4KkzR.js","assets/index-DZcytXnu.css"])))=>i.map(i=>d[i]);
-import{i as o,cv as t}from"./index-DVt4KkzR.js";const i=o("GoogleAuth",{web:()=>t(()=>import("./web-K_bJb1vl.js"),__vite__mapDeps([0,1,2])).then(e=>new e.GoogleAuthWeb)});export{i as GoogleAuth};
