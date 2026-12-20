@@ -1,1 +1,0 @@
-import{I as a,eY as d}from"./index-CHWK5XCz.js";import{R as i}from"./read-badge.utils-CTuovx7t.js";function R({icon:e,labels:s,auto:r=!1,separator:t,separatorClassName:o,hoverCardInput:m,dataE2e:n}){return a.jsx("span",{"data-e2e":n,className:i,children:a.jsx(d,{icon:e,labels:s,auto:r,separator:t,separatorClassName:o,hoverCardInput:m})})}export{R};

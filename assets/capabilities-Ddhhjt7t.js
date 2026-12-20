@@ -1,0 +1,1 @@
+const n={string:["==","!=","includes","in","notIn","has","hasNot"],number:["==","!=","<",">","<=",">=","in","notIn"],date:["==","!=","<",">","<=",">=","in","notIn"],boolean:["==","!=","has","hasNot"]};export{n as F};
