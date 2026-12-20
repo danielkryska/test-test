@@ -1,0 +1,1 @@
+import{j as m,ea as i}from"./index-BKOqbXN2.js";function o(e,s){for(var t,u=-1,a=e.length;++u<a;){var n=s(e[u]);n!==void 0&&(t=t===void 0?n:t+n)}return t}var f=o,r=i,l=f;function b(e,s){return e&&e.length?l(e,r(s)):0}var d=b;const g=m(d);export{g as s};
