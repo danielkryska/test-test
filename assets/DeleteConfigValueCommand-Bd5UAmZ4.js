@@ -1,1 +1,0 @@
-import{R as t,dM as s,aK as n,dF as l}from"./index-BjYd-Myl.js";class r extends t{constructor(e){super(),this.key=e}}class d{validate(e){return e.key.getErrors()}}class i{async handle(e){await s().send(new n(l,{id:e.key.getResult()}))}}export{r as D,d as a,i as b};
