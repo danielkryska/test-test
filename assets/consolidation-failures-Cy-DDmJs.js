@@ -1,0 +1,1 @@
+import{D as i}from"./index-AaaD0goh.js";const n=t=>t instanceof i?t.details===void 0?t.title:`${t.title}: ${t.details}`:t instanceof Error?t.message:String(t),c=async(t,a,s)=>{try{return await s()}catch(e){a.push({scope:t,error:n(e)});return}};export{n as e,c as g};
