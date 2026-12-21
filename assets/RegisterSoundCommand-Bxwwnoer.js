@@ -1,0 +1,1 @@
+import{R as a,f8 as e,fg as r}from"./index-CA5k9AgX.js";class n extends a{constructor(s){super(),this.registration=s}}class i{validate(s){return s.registration.getErrors()}}class d{async handle(s){e().set(r,s.registration)}}export{n as R,i as a,d as b};
