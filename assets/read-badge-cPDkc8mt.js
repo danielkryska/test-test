@@ -1,1 +1,0 @@
-import{a1 as a,fz as d}from"./index-BiEssoTL.js";import{R as f}from"./read-badge.utils-CxrAc3sc.js";function x({icon:e,labels:s,auto:r=!1,separator:t,separatorClassName:o,hoverCardInput:m,dataE2e:n}){return a.jsx("span",{"data-e2e":n,className:f,children:a.jsx(d,{icon:e,labels:s,auto:r,separator:t,separatorClassName:o,hoverCardInput:m})})}export{x as R};
