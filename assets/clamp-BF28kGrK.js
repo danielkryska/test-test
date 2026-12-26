@@ -1,1 +1,0 @@
-import{j as t,eK as n}from"./index-CYIOER7q.js";function s(i,a,f){return i===i&&(f!==void 0&&(i=i<=f?i:f),a!==void 0&&(i=i>=a?i:a)),i}var c=s,C=c,d=n;function m(i,a,f){return f===void 0&&(f=a,a=void 0),f!==void 0&&(f=d(f),f=f===f?f:0),a!==void 0&&(a=d(a),a=a===a?a:0),C(d(i),a,f)}var v=m;const j=t(v);export{j as c};

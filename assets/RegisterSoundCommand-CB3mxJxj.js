@@ -1,0 +1,1 @@
+import{R as a,fo as e,fw as r}from"./index-BXLg_vfK.js";class n extends a{constructor(s){super(),this.registration=s}}class i{validate(s){return s.registration.getErrors()}}class d{async handle(s){e().set(r,s.registration)}}export{n as R,i as a,d as b};

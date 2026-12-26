@@ -1,0 +1,1 @@
+import{R as t,dY as s,ar as n,dO as l}from"./index-BXLg_vfK.js";class r extends t{constructor(e){super(),this.key=e}}class d{validate(e){return e.key.getErrors()}}class i{async handle(e){await s().send(new n(l,{id:e.key.getResult()}))}}export{r as D,d as a,i as b};

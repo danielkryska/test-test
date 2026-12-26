@@ -1,0 +1,1 @@
+import{m as s,af as d}from"./index-BXLg_vfK.js";const h=4;async function m(a,i,c){const o=Math.min(i,a.length);if(o<1)return;const e=s(a,(n,t)=>({item:n,index:t})),r=d(e,Math.ceil(e.length/o));await Promise.all(s(r,async n=>{for(const{item:t,index:u}of n)await c(t,u)}))}export{h as B,m as r};

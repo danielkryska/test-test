@@ -1,0 +1,1 @@
+import{f0 as s,f1 as r,eC as d,F as f}from"./index-BXLg_vfK.js";var x=r,o=d,u=s,v=Math.max,I=Math.min;function g(n,i,a){var t=n==null?0:n.length;if(!t)return-1;var e=t-1;return a!==void 0&&(e=u(a),e=a<0?v(t+e,0):I(e,t-1)),x(n,o(i),e,!0)}var l=g;const h=f(l);export{h as a,l as f};
