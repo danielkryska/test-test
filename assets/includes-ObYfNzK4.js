@@ -1,0 +1,1 @@
+import{aM as e,fh as g,ew as u,ex as v}from"./index-KqWCaadw.js";import{i as _}from"./isString-Cv5fIfAc.js";import{a as p}from"./values-BAlVKLIi.js";var h=v,M=g,O=_,b=u,f=p,k=Math.max;function n(s,i,a,t){s=M(s)?s:f(s),a=a&&!t?b(a):0;var r=s.length;return a<0&&(a=k(r+a,0)),O(s)?a<=r&&s.indexOf(i,a)>-1:!!r&&h(s,i,a)>-1}var y=n;const j=e(y);export{j as i};

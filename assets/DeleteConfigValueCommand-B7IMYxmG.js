@@ -1,0 +1,1 @@
+import{R as t,e2 as s,ap as n,dU as l}from"./index-KqWCaadw.js";class r extends t{constructor(e){super(),this.key=e}}class i{validate(e){return e.key.getErrors()}}class d{async handle(e){await s().send(new n(l,{id:e.key.getResult()}))}}export{r as D,i as a,d as b};

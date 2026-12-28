@@ -1,0 +1,1 @@
+import{m as s,ad as u}from"./index-KqWCaadw.js";const m=4;async function f(a,i,c){const o=Math.min(i,a.length);if(o<1)return;const e=s(a,(n,t)=>({item:n,index:t})),r=u(e,Math.ceil(e.length/o));await Promise.all(s(r,async n=>{for(const{item:t,index:d}of n)await c(t,d)}))}export{m as B,f as r};
