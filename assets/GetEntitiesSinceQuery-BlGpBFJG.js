@@ -1,1 +1,0 @@
-import{R as t}from"./index-KqWCaadw.js";class n extends t{constructor(s,r,a){super(),this.entityClass=s,this.after=r,this.limit=a}}class o extends t{constructor(s){super(),this.tableNames=s}}export{n as G,o as a};

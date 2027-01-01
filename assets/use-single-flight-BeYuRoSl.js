@@ -1,0 +1,1 @@
+import{X as t,c3 as i}from"./index-CnRUljeq.js";function s(u,e){const r=t.useRef(null),c=t.useRef(u);return i(c,u),t.useCallback(()=>{var f;if(((f=r.current)==null?void 0:f.key)===e)return r.current.promise;const n=c.current().finally(()=>{var l;((l=r.current)==null?void 0:l.promise)===n&&(r.current=null)});return r.current={key:e,promise:n},n},[e])}export{s as u};

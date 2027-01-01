@@ -1,0 +1,1 @@
+import{R as t,d$ as s,ao as n,dR as o}from"./index-CnRUljeq.js";class r extends t{constructor(e){super(),this.key=e}}class d{validate(e){return e.key.getErrors()}}class i{async handle(e){await s().send(new n(o,{id:e.key.getResult()}))}}export{r as D,d as a,i as b};

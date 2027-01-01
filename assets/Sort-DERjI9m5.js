@@ -1,0 +1,1 @@
+import{a3 as s,D as n,gi as r}from"./index-CnRUljeq.js";import{S as t}from"./SortOption-3LDD_2DT.js";class u extends s{validate(o){const e=[];return o.field||e.push(new n("sort field must not be empty")),t.includes(o.option)||e.push(new n("unknown sort option")),r.includes(o.valueType)||e.push(new n("unknown value type")),e}}export{u as S};

@@ -1,1 +1,0 @@
-import{aM as a,fh as e,f6 as t,fi as i}from"./index-KqWCaadw.js";import{i as g}from"./isString-Cv5fIfAc.js";import{_ as f}from"./_stringSize-BAmnU02Z.js";var m=i,n=t,p=e,u=g,_=f,z="[object Map]",S="[object Set]";function b(r){if(r==null)return 0;if(p(r))return u(r)?_(r):r.length;var s=n(r);return s==z||s==S?r.size:m(r).length}var v=b;const j=a(v);export{j as s};

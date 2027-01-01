@@ -1,0 +1,1 @@
+import{aL as a,ff as e,f4 as t,fg as i}from"./index-CnRUljeq.js";import{i as g}from"./isString-B8bk-BXJ.js";import{_ as f}from"./_stringSize-E7BBTiUw.js";var m=i,n=t,p=e,u=g,_=f,z="[object Map]",S="[object Set]";function b(r){if(r==null)return 0;if(p(r))return u(r)?_(r):r.length;var s=n(r);return s==z||s==S?r.size:m(r).length}var v=b;const L=a(v);export{L as s};

@@ -1,0 +1,1 @@
+import{m as s,ac as d}from"./index-CnRUljeq.js";const m=4;async function f(a,c,i){const o=Math.min(c,a.length);if(o<1)return;const e=s(a,(n,t)=>({item:n,index:t})),r=d(e,Math.ceil(e.length/o));await Promise.all(s(r,async n=>{for(const{item:t,index:u}of n)await i(t,u)}))}export{m as B,f as r};

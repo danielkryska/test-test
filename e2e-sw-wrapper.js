@@ -40,7 +40,7 @@ if (!proto.__reviveE2EPatched) {
     try {
       const real = origShow.call(this, title, options)
       return real.catch(() => undefined) // headless: no display service
-    } catch (err) {
+    } catch {
       return Promise.resolve(undefined)
     }
   }

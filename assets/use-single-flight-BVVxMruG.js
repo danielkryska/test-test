@@ -1,1 +1,0 @@
-import{Y as t}from"./index-KqWCaadw.js";function o(u,e){const r=t.useRef(null),c=t.useRef(u);return c.current=u,t.useCallback(()=>{var l;if(((l=r.current)==null?void 0:l.key)===e)return r.current.promise;const n=c.current().finally(()=>{var f;((f=r.current)==null?void 0:f.promise)===n&&(r.current=null)});return r.current={key:e,promise:n},n},[e])}export{o as u};
